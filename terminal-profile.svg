@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="390" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+  <title id="title">Shashwati Pingalkar — developer terminal profile</title>
+  <desc id="desc">A mint-green terminal card introducing Shashwati Pingalkar as an aspiring full-stack developer.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#071b18"/>
+      <stop offset="100%" stop-color="#0b2923"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="1196" height="386" rx="22" fill="url(#bg)" stroke="#35d6a0" stroke-width="3"/>
+  <path d="M2 66 H1198" stroke="#246b57" stroke-width="2"/>
+  <circle cx="34" cy="34" r="8" fill="#ff6b6b"/>
+  <circle cx="62" cy="34" r="8" fill="#ffd166"/>
+  <circle cx="90" cy="34" r="8" fill="#35d6a0"/>
+  <text x="600" y="41" text-anchor="middle" fill="#a8cfc2" font-family="Consolas, monospace" font-size="18">~/pingalkarshashwati — terminal</text>
+  <text x="70" y="125" fill="#71f0bf" font-family="Consolas, monospace" font-size="23">$ whoami</text>
+  <text x="70" y="184" fill="#e5fff5" font-family="Consolas, monospace" font-size="43" font-weight="700">Shashwati Pingalkar</text>
+  <text x="70" y="225" fill="#a8cfc2" font-family="Consolas, monospace" font-size="24">Aspiring Full-Stack Developer</text>
+  <text x="70" y="280" fill="#71f0bf" font-family="Consolas, monospace" font-size="22">&gt; Building things, breaking things, learning things.</text>
+  <text x="70" y="337" fill="#78a99a" font-family="Consolas, monospace" font-size="18">Python  |  Backend  |  DSA  |  Learning by building</text>
+  <text x="1128" y="345" text-anchor="end" fill="#35d6a0" font-family="Consolas, monospace" font-size="16">[ ONLINE ]</text>
+</svg>
